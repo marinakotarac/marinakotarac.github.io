@@ -774,7 +774,7 @@ window.BOOK_DATABASES_OTHER = {
         "firstPageThumb": "prva_th/češko_moravsko_slovački.jpg"
       },
       {
-        "localName": "Češki Valaški jezik",
+        "localName": "Češki, Valaški jezik",
         "englishName": "Czech Wallachian language",
         "title": "Malučký princ",
         "wikiUrl": "https://en.wikipedia.org/wiki/Moravian_Wallachia",
