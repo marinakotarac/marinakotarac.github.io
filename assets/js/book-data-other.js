@@ -4,6 +4,16 @@ window.BOOK_DATABASES_OTHER = {
     "description": "Prevodna i visejezicka izdanja iz fizicke kolekcije Marine Kotarac na jezicima van srpskog.",
     "items": [
          {
+        "localName": "Hrvatski jezik",
+        "englishName": "Croatian language",
+        "title": "Mali princ",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Croatian_language",
+        "coverImage": "naslovna/hrvatski_puzzle.jpg",
+        "coverThumb": "naslovna_th/hrvatski_puzzle.jpg",
+        "firstPageImage": "prva/hrvatski_puzzle.jpg",
+        "firstPageThumb": "prva_th/hrvatski_puzzle.jpg"
+      },
+         {
         "localName": "Italijanski, Nones dijalekt",
         "englishName": "Italian Nones dialect",
         "title": "El Prinzipòt",
