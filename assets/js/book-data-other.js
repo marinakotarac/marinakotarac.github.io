@@ -3,6 +3,16 @@ window.BOOK_DATABASES_OTHER = {
     "title": "Knjige na drugim jezicima",
     "description": "Prevodna i visejezicka izdanja iz fizicke kolekcije Marine Kotarac na jezicima van srpskog.",
     "items": [
+         {
+        "localName": "Češki, laški dijalekt",
+        "englishName": "Czech, Lach dialects",
+        "title": "Malunky prync",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Lach_dialects",
+        "coverImage": "naslovna/ceski_laski_dijalekt.jpg",
+        "coverThumb": "naslovna_th/ceski_laski_dijalekt.jpg",
+        "firstPageImage": "prva/ceski_laski_dijalekt.jpg",
+        "firstPageThumb": "prva_th/ceski_laski_dijalekt.jpg"
+      },
         {
         "localName": "Svati jezik",
         "englishName": "Siswati or Swazi language",
