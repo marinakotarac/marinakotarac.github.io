@@ -3,6 +3,16 @@ window.BOOK_DATABASES_OTHER = {
     "title": "Knjige na drugim jezicima",
     "description": "Prevodna i visejezicka izdanja iz fizicke kolekcije Marine Kotarac na jezicima van srpskog.",
     "items": [
+            {
+        "localName": "Italijanski, Fermo dijalekt",
+        "englishName": "Italian dialect from Fermo",
+        "title": "Lu Picculu Principe",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Central_Marchigiano_dialect",
+        "coverImage": "naslovna/italijanski_fermo_dijalekt.jpg",
+        "coverThumb": "naslovna_th/italijanski_fermo_dijalekt.jpg",
+        "firstPageImage": "prva/italijanski_fermo_dijalekt.jpg",
+        "firstPageThumb": "prva_th/italijanski_fermo_dijalekt.jpg"
+      },
          {
         "localName": "Češki, laški dijalekt",
         "englishName": "Czech, Lach dialects",
