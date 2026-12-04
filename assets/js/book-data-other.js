@@ -3,7 +3,17 @@ window.BOOK_DATABASES_OTHER = {
     "title": "Knjige na drugim jezicima",
     "description": "Prevodna i visejezicka izdanja iz fizicke kolekcije Marine Kotarac na jezicima van srpskog.",
     "items": [
-            {
+         {
+        "localName": "Italijanski, Nones dijalekt",
+        "englishName": "Italian Nones dialect",
+        "title": "El Prinzipòt",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nones_dialect",
+        "coverImage": "naslovna/italijanski_nones_dijalekt.jpg",
+        "coverThumb": "naslovna_th/italijanski_nones_dijalekt.jpg",
+        "firstPageImage": "prva/italijanski_nones_dijalekt.jpg",
+        "firstPageThumb": "prva_th/italijanski_nones_dijalekt.jpg"
+      },
+         {
         "localName": "Italijanski, Fermo dijalekt",
         "englishName": "Italian dialect from Fermo",
         "title": "Lu Picculu Principe",
