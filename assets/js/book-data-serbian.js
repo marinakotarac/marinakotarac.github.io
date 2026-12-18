@@ -8,6 +8,16 @@ window.BOOK_DATABASES_SERBIAN = {
         "englishName": "Serbian Cyrillic",
         "title": "Мали принц",
         "wikiUrl": "https://en.wikipedia.org/wiki/Serbian_Cyrillic_alphabet",
+        "coverImage": "naslovna/srpski_cirilica_sezam.jpg",
+        "coverThumb": "naslovna_th/srpski_cirilica_sezam.jpg",
+        "firstPageImage": "prva/srpski_cirilica_sezam.jpg",
+        "firstPageThumb": "prva_th/srpski_cirilica_sezam.jpg"
+      },
+         {
+        "localName": "Srpski ćirilica",
+        "englishName": "Serbian Cyrillic",
+        "title": "Мали принц",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Serbian_Cyrillic_alphabet",
         "coverImage": "naslovna/srpski-cirilica_epoha2.jpg",
         "coverThumb": "naslovna_th/srpski-cirilica_epoha2.jpg",
         "firstPageImage": "prva/srpski-cirilica_epoha2.jpg",
