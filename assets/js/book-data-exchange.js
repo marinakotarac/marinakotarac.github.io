@@ -4,7 +4,7 @@ window.BOOK_DATABASES_EXCHANGE = {
   "englishTitle": "Books for Exchange",
   "description": "Duplikati i primerci namenjeni razmeni sa kolekcionarima, izdvojeni kao poseban katalog sa kontakt podacima.",
   "englishDescription": "Duplicate copies and books available for exchange with fellow collectors, gathered in a dedicated catalog with contact details.",
-  "items": 
+  "items": [
      {
         "localName": "Španski jezik",
         "englishName": "Spanish language",
